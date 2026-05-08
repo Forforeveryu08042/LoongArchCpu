@@ -1,0 +1,28 @@
+# Vivado generated files
+*.xpr
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.gen/
+*.hbs/
+.Xil/
+vivado*.log
+vivado*.jou
+vivado*.str
+*.wdb
+*.pb
+
+# Simulation outputs
+*.vcd
+*.vpd
+*.fsdb
+cpu_sim
+*.o
+*.exe
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
